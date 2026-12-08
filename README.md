@@ -37,6 +37,14 @@ Choose a server to watch. Focus Guard tracks time there while the Discord tab is
 - **One-click controls** — open the Focus Guard panel from its small status pill beside Discord’s inbox.
 - **Managed lists** — review and remove watched servers and whitelisted channels from the panel.
 
+## 👀 UI previews
+
+These illustrative previews show the Focus Guard panel and the cooldown overlay. Server and channel names are placeholders; the Discord page behind them is simplified.
+
+<p align="center">
+  <img src="screenshots/settings-panel.svg" alt="Focus Guard settings panel with adjustable timers and server/channel lists" width="49%">
+  <img src="screenshots/lockout-screen.svg" alt="Watched Discord chat blurred during the cooldown, with a timer and whitelist shortcut" width="49%">
+</p>
 ## 🚀 Install
 
 1. Install the [Tampermonkey browser extension](https://www.tampermonkey.net/) if you don't already use it.
@@ -85,3 +93,4 @@ discord-focus-guard/
 ```
 
 <div align="center"><sub>A small speed bump between you and one more scroll. 🛡️</sub></div>
+

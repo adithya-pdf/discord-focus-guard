@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Discord Focus Guard settings panel preview</title>
+  <desc id="desc">Illustrative Discord-style interface with the Focus Guard settings modal open and generic placeholder server and channel names.</desc>
+  <rect width="1200" height="820" fill="#313338"/>
+  <rect width="72" height="820" fill="#1e1f22"/>
+  <circle cx="36" cy="38" r="23" fill="#5865f2"/><text x="36" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#fff">D</text>
+  <circle cx="36" cy="98" r="21" fill="#35373c"/><text x="36" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#dbdee1">✦</text>
+  <circle cx="36" cy="153" r="21" fill="#35373c"/><text x="36" y="159" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#dbdee1">◈</text>
+  <rect x="72" width="230" height="820" fill="#2b2d31"/>
+  <text x="94" y="39" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#f2f3f5">Focus Lab</text><text x="273" y="39" font-family="Arial,sans-serif" font-size="19" fill="#b5bac1">⌄</text>
+  <rect x="90" y="67" width="194" height="34" rx="6" fill="#1e1f22"/><text x="105" y="89" font-family="Arial,sans-serif" font-size="12" fill="#949ba4">Find a channel</text>
+  <text x="94" y="135" font-family="Arial,sans-serif" font-size="10" font-weight="bold" letter-spacing="1.4" fill="#949ba4">TEXT CHANNELS</text>
+  <text x="101" y="174" font-family="Arial,sans-serif" font-size="14" fill="#949ba4">#</text><text x="122" y="174" font-family="Arial,sans-serif" font-size="14" fill="#dbdee1">general</text>
+  <rect x="87" y="187" width="202" height="34" rx="5" fill="#404249"/><text x="101" y="210" font-family="Arial,sans-serif" font-size="14" fill="#b5bac1">#</text><text x="122" y="210" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">focus-room</text>
+  <text x="101" y="252" font-family="Arial,sans-serif" font-size="14" fill="#949ba4">#</text><text x="122" y="252" font-family="Arial,sans-serif" font-size="14" fill="#949ba4">resources</text>
+  <rect x="302" width="898" height="56" fill="#313338"/><path d="M302 56H1200" stroke="#25262a"/>
+  <text x="329" y="34" font-family="Arial,sans-serif" font-size="14" fill="#949ba4">#</text><text x="348" y="34" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#f2f3f5">focus-room</text>
+  <rect x="1071" y="14" width="111" height="28" rx="14" fill="#2b2d31" stroke="#5865f2"/><text x="1126" y="33" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="600" fill="#dbdee1">Stare: 18s</text>
+  <circle cx="349" cy="111" r="17" fill="#5865f2"/><text x="377" y="108" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#f2f3f5">Mira</text><text x="421" y="108" font-family="Arial,sans-serif" font-size="10" fill="#949ba4">Today at 9:12 AM</text><text x="377" y="132" font-family="Arial,sans-serif" font-size="13" fill="#dbdee1">One thing at a time. You’ve got this.</text>
+  <circle cx="349" cy="178" r="17" fill="#9b59b6"/><text x="377" y="175" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#f2f3f5">Alex</text><text x="411" y="175" font-family="Arial,sans-serif" font-size="10" fill="#949ba4">Today at 9:14 AM</text><text x="377" y="199" font-family="Arial,sans-serif" font-size="13" fill="#dbdee1">Quiet mode is working great.</text>
+  <rect y="0" width="1200" height="820" fill="#0e0f12" opacity="0.54"/>
+  <rect x="392" y="64" width="416" height="692" rx="12" fill="#313338" stroke="#3f4147"/>
+  <path d="M392 76a12 12 0 0 1 12-12h392a12 12 0 0 1 12 12v48H392z" fill="#2b2d31"/><path d="M392 124h416" stroke="#1e1f22"/>
+  <text x="418" y="99" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#f2f3f5">Discord Focus Guard</text><text x="780" y="99" text-anchor="end" font-family="Arial,sans-serif" font-size="22" fill="#b5bac1">×</text>
+  <rect x="414" y="143" width="372" height="43" rx="6" fill="#2b2d31"/><text x="430" y="169" font-family="Arial,sans-serif" font-size="12" fill="#dbdee1">Stare Budget</text><text x="770" y="169" text-anchor="end" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#f4c95d">18s left</text>
+  <rect x="414" y="198" width="181" height="35" rx="5" fill="#5865f2"/><text x="504" y="221" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">Unblacklist Server</text><rect x="605" y="198" width="181" height="35" rx="5" fill="#4e5058"/><text x="695" y="221" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">Remove Whitelist</text>
+  <rect x="414" y="244" width="372" height="35" rx="5" fill="#4e5058"/><text x="600" y="267" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">Reset Timer</text>
+  <rect x="414" y="290" width="372" height="45" rx="5" fill="#4e5058"/><rect x="414" y="290" width="112" height="45" rx="5" fill="#248046" opacity="0.8"/><text x="600" y="318" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">Hold 5s for 5m Pass</text>
+  <g font-family="Arial,sans-serif">
+    <text x="414" y="361" font-size="10" font-weight="700" letter-spacing="1" fill="#949ba4">STARE BUDGET (SEC)</text><rect x="414" y="370" width="178" height="34" rx="4" fill="#1e1f22" stroke="#3f4147"/><text x="426" y="392" font-size="12" fill="#f2f3f5">40</text>
+    <text x="608" y="361" font-size="10" font-weight="700" letter-spacing="1" fill="#949ba4">LOCKOUT (MIN)</text><rect x="608" y="370" width="178" height="34" rx="4" fill="#1e1f22" stroke="#3f4147"/><text x="620" y="392" font-size="12" fill="#f2f3f5">15</text>
+    <text x="414" y="431" font-size="10" font-weight="700" letter-spacing="1" fill="#949ba4">TYPING SLOWMODE (SEC)</text><rect x="414" y="440" width="178" height="34" rx="4" fill="#1e1f22" stroke="#3f4147"/><text x="426" y="462" font-size="12" fill="#f2f3f5">60</text>
+    <text x="608" y="431" font-size="10" font-weight="700" letter-spacing="1" fill="#949ba4">PASS LENGTH (MIN)</text><rect x="608" y="440" width="178" height="34" rx="4" fill="#1e1f22" stroke="#3f4147"/><text x="620" y="462" font-size="12" fill="#f2f3f5">5</text>
+    <text x="414" y="504" font-size="10" font-weight="700" letter-spacing="1" fill="#949ba4">BLACKLISTED SERVERS</text><rect x="414" y="514" width="372" height="55" rx="6" fill="#2b2d31"/><rect x="422" y="521" width="356" height="40" rx="4" fill="#1e1f22"/><text x="436" y="546" font-size="11" fill="#dbdee1">Focus Lab <tspan fill="#949ba4">(current)</tspan></text><text x="761" y="546" text-anchor="end" font-size="15" fill="#949ba4">×</text>
+    <text x="414" y="599" font-size="10" font-weight="700" letter-spacing="1" fill="#949ba4">WHITELISTED CHANNELS (THIS SERVER)</text><rect x="414" y="609" width="372" height="55" rx="6" fill="#2b2d31"/><rect x="422" y="616" width="356" height="40" rx="4" fill="#1e1f22"/><text x="436" y="641" font-size="11" fill="#dbdee1"># focus-room <tspan fill="#949ba4">(current)</tspan></text><text x="761" y="641" text-anchor="end" font-size="15" fill="#949ba4">×</text>
+  </g>
+  <text x="600" y="730" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#72767d">Illustrative UI preview · placeholder names</text>
+</svg>

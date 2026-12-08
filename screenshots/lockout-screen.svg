@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Discord Focus Guard lockout screen preview</title>
+  <desc id="desc">Illustrative Discord-style interface showing the watched chat blurred during a cooldown, with a timer and jump-to-whitelisted-channel action.</desc>
+  <defs><filter id="softBlur"><feGaussianBlur stdDeviation="5"/></filter></defs>
+  <rect width="1200" height="820" fill="#313338"/><rect width="72" height="820" fill="#1e1f22"/>
+  <circle cx="36" cy="38" r="23" fill="#5865f2"/><text x="36" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#fff">D</text><circle cx="36" cy="98" r="21" fill="#35373c"/><text x="36" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#dbdee1">✦</text><circle cx="36" cy="153" r="21" fill="#35373c"/><text x="36" y="159" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#dbdee1">◈</text>
+  <rect x="72" width="230" height="820" fill="#2b2d31"/><text x="94" y="39" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#f2f3f5">Focus Lab</text><text x="273" y="39" font-family="Arial,sans-serif" font-size="19" fill="#b5bac1">⌄</text>
+  <text x="94" y="92" font-family="Arial,sans-serif" font-size="10" font-weight="bold" letter-spacing="1.4" fill="#949ba4">TEXT CHANNELS</text><rect x="87" y="110" width="202" height="34" rx="5" fill="#404249"/><text x="101" y="133" font-family="Arial,sans-serif" font-size="14" fill="#b5bac1">#</text><text x="122" y="133" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">general</text><text x="101" y="175" font-family="Arial,sans-serif" font-size="14" fill="#949ba4">#</text><text x="122" y="175" font-family="Arial,sans-serif" font-size="14" fill="#949ba4">focus-room</text><text x="101" y="217" font-family="Arial,sans-serif" font-size="14" fill="#949ba4">#</text><text x="122" y="217" font-family="Arial,sans-serif" font-size="14" fill="#949ba4">resources</text>
+  <rect x="302" width="898" height="56" fill="#313338"/><path d="M302 56H1200" stroke="#25262a"/><text x="329" y="34" font-family="Arial,sans-serif" font-size="14" fill="#949ba4">#</text><text x="348" y="34" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#f2f3f5">general</text>
+  <rect x="1070" y="14" width="112" height="28" rx="14" fill="#da373c" stroke="#f23f42"/><text x="1126" y="33" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">Locked: 14m 22s</text>
+  <g filter="url(#softBlur)" opacity="0.9">
+    <circle cx="349" cy="112" r="17" fill="#5865f2"/><text x="377" y="109" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#f2f3f5">Mira</text><text x="421" y="109" font-family="Arial,sans-serif" font-size="10" fill="#949ba4">Today at 9:12 AM</text><text x="377" y="133" font-family="Arial,sans-serif" font-size="13" fill="#dbdee1">Morning! Sharing the notes from yesterday.</text>
+    <circle cx="349" cy="184" r="17" fill="#9b59b6"/><text x="377" y="181" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#f2f3f5">Alex</text><text x="411" y="181" font-family="Arial,sans-serif" font-size="10" fill="#949ba4">Today at 9:16 AM</text><text x="377" y="205" font-family="Arial,sans-serif" font-size="13" fill="#dbdee1">That sounds good. Let's pick this up after lunch.</text>
+    <rect x="328" y="728" width="842" height="46" rx="8" fill="#383a40"/><text x="350" y="756" font-family="Arial,sans-serif" font-size="13" fill="#949ba4">Message #general</text>
+  </g>
+  <rect x="302" y="56" width="898" height="764" fill="#141518" opacity="0.40"/>
+  <rect x="302" y="56" width="898" height="764" fill="#141518" opacity="0.30"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="751" y="377" font-size="24" font-weight="700" fill="#f2f3f5">Time’s Up</text>
+    <text x="751" y="410" font-size="14" fill="#b5bac1">Unlocks in 14m 22s</text>
+    <rect x="614" y="439" width="274" height="42" rx="5" fill="#248046"/><text x="751" y="465" font-size="13" font-weight="700" fill="#fff">Jump to Whitelisted Channel</text>
+    <text x="751" y="531" font-size="11" fill="#949ba4">Take a breather. Your focus budget resets when the cooldown ends.</text>
+  </g>
+  <text x="751" y="793" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#72767d">Illustrative UI preview · placeholder names</text>
+</svg>
